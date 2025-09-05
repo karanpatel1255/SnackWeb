@@ -1,0 +1,4004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gujarat Farsan - Authentic Gujarati Namkeen</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #E85C0D;
+            --accent-color: #FFB347;
+            --secondary-color: #FFD580;
+            --bg-light: #FFF8E7;
+            --text-dark: #2c2c2c;
+            --text-light: #666;
+            --shadow: 0 4px 15px rgba(232, 92, 13, 0.1);
+            --whatsapp-green: #25D366;
+            --upi-blue: #007ACC; /* Generic UPI blue */
+
+            /* New Animation Colors */
+            --decoration-color-1: rgba(255, 179, 71, 0.3); /* Accent color with transparency */
+            --decoration-color-2: rgba(232, 92, 13, 0.2); /* Primary color with transparency */
+            --decoration-color-3: rgba(255, 213, 128, 0.4); /* Secondary color with transparency */
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            padding: 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(232, 92, 13, 0.3);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            padding: 1rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .nav-links a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .cart-btn {
+            background: white;
+            color: var(--primary-color);
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .cart-btn:hover {
+            background: var(--bg-light);
+            transform: scale(1.05);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            width: 25px;
+            height: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Page Container */
+        .page-container {
+            margin-top: 80px;
+            min-height: calc(100vh - 80px);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--secondary-color), var(--bg-light));
+            padding: 80px 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: radial-gradient(circle, var(--decoration-color-3) 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.5;
+            z-index: 0;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(232, 92, 13, 0.2);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #333333;
+            margin-bottom: 2rem;
+        }
+
+        .cta-btn {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .cta-btn:hover {
+            background: var(--accent-color);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(232, 92, 13, 0.4);
+        }
+
+        /* Hero Carousel */
+        .hero-carousel {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .carousel-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: -1;
+            transition: opacity 1s cubic-bezier(0, 0, 0.72, 1.23)
+        }
+
+        .carousel-image.active {
+            opacity: 0.3; /* Subtle background */
+        }
+
+        /* Hero Decorative Elements */
+        .hero-element {
+            position: absolute;
+            background: var(--decoration-color-1);
+            border-radius: 50%;
+            opacity: 0.6;
+            filter: blur(10px);
+            z-index: 0;
+        }
+
+        .hero-element.mandala {
+            width: 150px;
+            height: 150px;
+            top: 10%;
+            left: 5%;
+            background: var(--decoration-color-2);
+            animation: rotate 20s linear infinite, float-alt 8s ease-in-out infinite;
+        }
+
+        .hero-element.circle-large {
+            width: 200px;
+            height: 200px;
+            bottom: 15%;
+            right: 10%;
+            background: var(--decoration-color-3);
+            animation: scale-pulse 6s ease-in-out infinite alternate, float 7s ease-in-out infinite;
+        }
+
+        .hero-element.circle-small {
+            width: 80px;
+            height: 80px;
+            top: 5%;
+            right: 20%;
+            background: var(--decoration-color-1);
+            animation: float 5s ease-in-out infinite, rotate-slow 15s linear infinite;
+        }
+
+        .hero-element.triangle {
+            width: 0;
+            height: 0;
+            border-left: 70px solid transparent;
+            border-right: 70px solid transparent;
+            border-bottom: 120px solid var(--decoration-color-2);
+            border-radius: 0;
+            top: 60%;
+            left: 3%;
+            opacity: 0.5;
+            animation: float-alt 9s ease-in-out infinite, rotate 12s linear infinite;
+        }
+
+        /* Features Section */
+        .features-section {
+            padding: 80px 2rem;
+            background: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .features-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .features-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 3rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-card {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-color);
+            box-shadow: 0 15px 40px rgba(232, 92, 13, 0.1);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 2rem;
+            color: white;
+            box-shadow: 0 5px 15px rgba(232, 92, 13, 0.3);
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        .feature-decoration {
+            position: absolute;
+            background: var(--decoration-color-3);
+            border-radius: 50%;
+            opacity: 0.4;
+            filter: blur(8px);
+            z-index: 0;
+            animation: fade-in-up 1s ease-out forwards, scale-pulse 5s ease-in-out infinite alternate;
+        }
+
+        .feature-card:nth-child(1) .feature-decoration {
+            width: 60px;
+            height: 60px;
+            top: -10px;
+            left: -10px;
+            animation-delay: 0.2s;
+        }
+        .feature-card:nth-child(2) .feature-decoration {
+            width: 80px;
+            height: 80px;
+            bottom: -20px;
+            right: -20px;
+            background: var(--decoration-color-1);
+            animation-delay: 0.4s;
+        }
+        .feature-card:nth-child(3) .feature-decoration {
+            width: 70px;
+            height: 70px;
+            top: 50%;
+            left: -30px;
+            transform: translateY(-50%);
+            background: var(--decoration-color-2);
+            animation-delay: 0.6s;
+        }
+        .feature-card:nth-child(4) .feature-decoration {
+            width: 90px;
+            height: 90px;
+            bottom: -10px;
+            left: -10px;
+            background: var(--decoration-color-3);
+            animation-delay: 0.8s;
+        }
+
+        /* Popular Products Section */
+        .popular-products {
+            padding: 80px 2rem;
+            background: var(--bg-light);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .popular-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 3rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+        }
+
+        .popular-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .view-all-container {
+            text-align: center;
+        }
+
+        .view-all-btn {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .view-all-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(232, 92, 13, 0.4);
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(232, 92, 13, 0.2);
+        }
+
+        .product-decoration {
+            position: absolute;
+            background: var(--decoration-color-2);
+            border-radius: 50%;
+            opacity: 0.3;
+            filter: blur(5px);
+            z-index: 0;
+            animation: fade-in-up 1s ease-out forwards, rotate-slow 10s linear infinite;
+        }
+
+        .product-card:nth-child(odd) .product-decoration {
+            width: 50px;
+            height: 50px;
+            top: 10px;
+            right: 10px;
+            animation-delay: 0.1s;
+        }
+        .product-card:nth-child(even) .product-decoration {
+            width: 70px;
+            height: 70px;
+            bottom: 10px;
+            left: 10px;
+            background: var(--decoration-color-1);
+            animation-delay: 0.3s;
+        }
+
+        /* Stats Section */
+        .stats-section {
+            padding: 80px 2rem;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stats-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 0rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255 255 255 / 45%);
+            transition: all 0.3s ease;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 1rem;
+        }
+
+        .stat-icon {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .stat-decoration {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            opacity: 0.8;
+            filter: blur(5px);
+            z-index: 0;
+            animation: fade-in-up 1s ease-out forwards, float-alt 7s ease-in-out infinite;
+        }
+
+        .stat-card:nth-child(1) .stat-decoration {
+            width: 40px;
+            height: 40px;
+            top: 10px;
+            left: 10px;
+            animation-delay: 0.1s;
+        }
+        .stat-card:nth-child(2) .stat-decoration {
+            width: 50px;
+            height: 50px;
+            bottom: 10px;
+            right: 10px;
+            animation-delay: 0.3s;
+        }
+        .stat-card:nth-child(3) .stat-decoration {
+            width: 60px;
+            height: 60px;
+            top: 50%;
+            right: -20px;
+            transform: translateY(-50%);
+            animation-delay: 0.5s;
+        }
+        .stat-card:nth-child(4) .stat-decoration {
+            width: 70px;
+            height: 70px;
+            bottom: -10px;
+            left: -10px;
+            animation-delay: 0.7s;
+        }
+
+        /* Testimonials Section */
+        .testimonials-section {
+            padding: 80px 2rem;
+            background: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonials-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonials-carousel-wrapper {
+            position: relative;
+            overflow: hidden;
+            padding: 0 50px;
+        }
+
+        .testimonials-grid {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .testimonial-card {
+            flex: 0 0 33.33%;
+            min-width: 300px;
+            box-sizing: border-box;
+            padding: 2rem;
+            background: var(--bg-light);
+            border-radius: 20px;
+            border-left: 5px solid var(--accent-color);
+            transition: all 0.3s ease;
+            position: relative;
+            box-shadow: var(--shadow);
+            margin-right: 2rem;
+            overflow: hidden;
+        }
+
+        .testimonial-card:last-child {
+            margin-right: 0;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(232, 92, 13, 0.1);
+        }
+
+        .testimonial-stars {
+            font-size: 1.5rem;
+            color: #FFD700;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-text {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: var(--primary-color);
+            text-align: right;
+        }
+
+        .testimonial-decoration {
+            position: absolute;
+            background: var(--decoration-color-1);
+            border-radius: 50%;
+            opacity: 0.3;
+            filter: blur(5px);
+            z-index: 0;
+            animation: fade-in-up 1s ease-out forwards, rotate-slow 12s linear infinite;
+        }
+
+        .testimonial-card:nth-child(odd) .testimonial-decoration {
+            width: 50px;
+            height: 50px;
+            top: -10px;
+            right: -10px;
+            animation-delay: 0.1s;
+        }
+        .testimonial-card:nth-child(even) .testimonial-decoration {
+            width: 60px;
+            height: 60px;
+            bottom: -10px;
+            left: -10px;
+            background: var(--decoration-color-3);
+            animation-delay: 0.3s;
+        }
+
+        .carousel-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            box-shadow: var(--shadow);
+            transition: background 0.3s ease;
+        }
+
+        .carousel-arrow:hover {
+            background: var(--accent-color);
+        }
+
+        .carousel-arrow.left {
+            left: 0;
+        }
+
+        .carousel-arrow.right {
+            right: 0;
+        }
+
+        /* Call to Action Section */
+        .cta-section {
+            padding: 80px 2rem;
+            background: linear-gradient(135deg, var(--secondary-color), var(--bg-light));
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta-content h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .cta-content p {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .primary-cta-btn {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .primary-cta-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(232, 92, 13, 0.4);
+        }
+
+        .secondary-cta-btn {
+            background: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .secondary-cta-btn:hover {
+            background: var(--primary-color);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .cta-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        .floating-snacks {
+            position: relative;
+            width: 200px;
+            height: 200px;
+        }
+
+        .snack-icon {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .snack-icon:nth-child(1) {
+            top: 0;
+            right: 0;
+            animation-delay: 0s;
+        }
+
+        .snack-icon:nth-child(2) {
+            bottom: 0;
+            left: 0;
+            animation-delay: 1s;
+        }
+
+        .snack-icon:nth-child(3) {
+            top: 50%;
+            right: 50%;
+            transform: translateY(-50%);
+            animation-delay: 2s;
+        }
+
+        .cta-decoration {
+            position: absolute;
+            background: var(--decoration-color-2);
+            border-radius: 50%;
+            opacity: 0.4;
+            filter: blur(10px);
+            z-index: 0;
+            animation: fade-in-up 1s ease-out forwards, scale-pulse 6s ease-in-out infinite alternate;
+        }
+
+        .cta-decoration.top-left {
+            width: 100px;
+            height: 100px;
+            top: 10%;
+            left: 5%;
+            animation-delay: 0.2s;
+        }
+        .cta-decoration.bottom-right {
+            width: 120px;
+            height: 120px;
+            bottom: 10%;
+            right: 5%;
+            background: var(--decoration-color-3);
+            animation-delay: 0.4s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        @keyframes float-alt {
+            0%, 100% { transform: translateY(0px) translateX(0px); }
+            25% { transform: translateY(-15px) translateX(10px); }
+            50% { transform: translateY(-30px) translateX(0px); }
+            75% { transform: translateY(-15px) translateX(-10px); }
+        }
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes rotate-slow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes scale-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        /* Search and Filter Section */
+        .search-filter-section {
+            padding: 2rem;
+            background: white;
+            box-shadow: var(--shadow);
+        }
+
+        .search-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .search-bar {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .search-input-wrapper {
+            flex: 2;
+            position: relative;
+            min-width: 300px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 1rem 1rem 1rem 3rem;
+            border: 2px solid var(--secondary-color);
+            border-radius: 25px;
+            font-size: 1rem;
+            background: var(--bg-light);
+            transition: all 0.3s ease;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 10px rgba(232, 92, 13, 0.2);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-light);
+            font-size: 1.2rem;
+        }
+
+        .category-filter, .sort-filter {
+            padding: 1rem 1.5rem;
+            border: 2px solid var(--secondary-color);
+            border-radius: 25px;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+
+        .category-filter:hover, .sort-filter:hover {
+            border-color: var(--primary-color);
+            background: var(--bg-light);
+        }
+
+        .category-tabs {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .category-tab {
+            padding: 0.8rem 1.5rem;
+            background: white;
+            border: 2px solid var(--secondary-color);
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .category-tab.active, .category-tab:hover {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        /* Products Section */
+        .products {
+            padding: 80px 2rem 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(232, 92, 13, 0.2);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .product-description {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .product-pricing {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .gram-options {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .gram-btn {
+            background: var(--bg-light);
+            border: 2px solid var(--secondary-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            transition: all 0.3s ease;
+        }
+
+        .gram-btn:hover, .gram-btn.active {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        .product-price {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .add-to-cart {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .add-to-cart:hover {
+            background: var(--accent-color);
+            transform: scale(1.05);
+        }
+
+        .view-product {
+            background: var(--secondary-color);
+            color: var(--text-dark);
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            width: 100%;
+            margin-bottom: 0.5rem;
+        }
+
+        .view-product:hover {
+            background: var(--accent-color);
+            color: white;
+        }
+
+        /* Pagination Styles */
+        .pagination-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 3rem 0;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .pagination-info {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin: 0 1rem;
+        }
+
+        .pagination-btn {
+            background: white;
+            border: 2px solid var(--secondary-color);
+            color: var(--text-dark);
+            padding: 0.8rem 1.2rem;
+            border-radius: 15px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .pagination-btn:hover:not(.disabled) {
+            background: var(--accent-color);
+            color: white;
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        .pagination-btn.disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .pagination-btn.current {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .pagination-numbers {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .page-number {
+            background: white;
+            border: 2px solid var(--secondary-color);
+            color: var(--text-dark);
+            padding: 0.8rem 1rem;
+            border-radius: 50%;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            min-width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .page-number:hover:not(.current) {
+            background: var(--accent-color);
+            color: white;
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+        }
+
+        .page-number.current {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        /* Product Detail Page */
+        .product-detail {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .product-detail-image {
+            width: 100%;
+            height: 400px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .product-detail-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-detail-info {
+            padding: 2rem 0;
+        }
+
+        .product-detail-title {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .product-detail-description {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            line-height: 1.8;
+        }
+
+        .product-detail-pricing {
+            margin-bottom: 2rem;
+        }
+
+        .gram-selector {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .gram-option {
+            background: white;
+            border: 2px solid var(--secondary-color);
+            padding: 1rem;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            flex: 1;
+            min-width: 120px;
+        }
+
+        .gram-option:hover, .gram-option.selected {
+            background: var(--accent-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .gram-weight {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .gram-price {
+            color: var(--text-light);
+            margin-top: 0.5rem;
+        }
+
+        .selected .gram-price {
+            color: white;
+        }
+
+        .current-price {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+        }
+
+        .detail-actions {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .detail-add-to-cart {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            flex: 2;
+        }
+
+        .back-btn {
+            background: var(--secondary-color);
+            color: var(--text-dark);
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            flex: 1;
+        }
+
+        .related-products {
+            margin-top: 4rem;
+        }
+
+        .related-title {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        /* Cart Modal */
+        .cart-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 2000;
+            backdrop-filter: blur(5px);
+        }
+
+        .cart-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 60px rgba(232, 92, 13, 0.3);
+        }
+
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--secondary-color);
+        }
+
+        .cart-title {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .close-cart {
+            background: none;
+            border: none;
+            font-size: 2rem;
+            color: var(--primary-color);
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .close-cart:hover {
+            color: var(--accent-color);
+        }
+
+        /* Updated Cart Item Styles */
+        .cart-item {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            margin-bottom: 0.8rem;
+            background: var(--bg-light);
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: all 0.2s ease-in-out;
+            position: relative; /* For remove button positioning */
+        }
+
+        .cart-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .cart-item-info {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+        }
+
+        .cart-item-name {
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 1.1rem;
+        }
+
+        .cart-item-weight, .cart-item-price-per-unit {
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .cart-item-total-price {
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 1.1rem;
+            margin-left: 1rem;
+            min-width: 60px; /* Ensure price column has enough space */
+            text-align: right;
+        }
+
+        .quantity-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin: 0 1rem;
+            background: white;
+            border: 1px solid var(--secondary-color);
+            border-radius: 20px;
+            padding: 0.2rem 0.5rem;
+        }
+
+        .quantity-btn {
+            background: none;
+            border: none;
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            cursor: pointer;
+            width: 25px;
+            height: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: background 0.2s ease;
+        }
+
+        .quantity-btn:hover {
+            background: var(--secondary-color);
+        }
+
+        .quantity-controls span {
+            font-weight: bold;
+            color: var(--text-dark);
+            min-width: 20px;
+            text-align: center;
+        }
+
+        .remove-item-btn {
+            background: none;
+            border: none;
+            color: #dc3545; /* Red color for remove */
+            font-size: 1.2rem;
+            cursor: pointer;
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            padding: 5px;
+            border-radius: 50%;
+            transition: background 0.2s ease;
+        }
+
+        .remove-item-btn:hover {
+            background: rgba(220, 53, 69, 0.1);
+        }
+
+        .cart-total {
+            text-align: center;
+            margin: 2rem 0;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            padding: 1rem;
+            background: var(--bg-light);
+            border-radius: 10px;
+        }
+
+        .checkout-btn {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .checkout-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(232, 92, 13, 0.4);
+        }
+
+        .empty-cart {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+        }
+
+        /* Customer Details Modal */
+        .customer-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 3000;
+            backdrop-filter: blur(5px);
+        }
+
+        .customer-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 60px rgba(232, 92, 13, 0.3);
+        }
+
+        .customer-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid var(--secondary-color);
+        }
+
+        .customer-title {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .customer-subtitle {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-weight: bold;
+        }
+
+        .form-input, .form-textarea, .form-select {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--secondary-color);
+            border-radius: 15px;
+            font-size: 1rem;
+            background: var(--bg-light);
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus, .form-textarea:focus, .form-select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 10px rgba(232, 92, 13, 0.2);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .required {
+            color: var(--primary-color);
+        }
+
+        .order-summary {
+            background: var(--bg-light);
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+        }
+
+        .order-summary-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .order-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid var(--secondary-color);
+        }
+
+        .order-item:last-child {
+            border-bottom: none;
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 1.1rem;
+        }
+
+        .form-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .cancel-btn {
+            background: #ccc;
+            color: var(--text-dark);
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            flex: 1;
+        }
+
+        .cancel-btn:hover {
+            background: #999;
+            color: white;
+        }
+
+        .whatsapp-btn {
+            background: linear-gradient(135deg, var(--whatsapp-green), #20c05a);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            flex: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+        }
+
+        .whatsapp-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        /* Payment Options Styles */
+        .payment-section {
+            margin: 2rem 0;
+            padding: 1.5rem;
+            background: var(--bg-light);
+            border-radius: 15px;
+            border: 2px solid var(--secondary-color);
+        }
+
+        .payment-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .payment-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* Adjusted for 2 options */
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .payment-option {
+            background: white;
+            border: 2px solid var(--secondary-color);
+            border-radius: 15px;
+            padding: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            position: relative;
+        }
+
+        .payment-option:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .payment-option.selected {
+            border-color: var(--primary-color);
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .payment-icon {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .payment-option.selected .payment-icon {
+            color: white;
+        }
+
+        .payment-name {
+            font-weight: bold;
+            margin-bottom: 0.3rem;
+        }
+
+        .payment-description {
+            font-size: 0.8rem;
+            color: var(--text-light);
+        }
+
+        .payment-option.selected .payment-description {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .upi-details {
+            display: none;
+            margin-top: 1rem;
+            padding: 1rem;
+            background: white;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .upi-details.show {
+            display: block;
+        }
+
+        .upi-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .upi-id {
+            background: var(--bg-light);
+            padding: 0.8rem;
+            border-radius: 10px;
+            font-family: monospace;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-align: center;
+            border: 2px dashed var(--secondary-color);
+        }
+
+        .copy-btn {
+            background: var(--accent-color);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            align-self: center;
+        }
+
+        .copy-btn:hover {
+            background: var(--primary-color);
+        }
+
+        .pay-upi-app-btn { /* This button is now removed as per request */
+            display: none;
+        }
+
+        .payment-note {
+            margin-top: 1rem;
+            padding: 1rem;
+            background: rgba(232, 92, 13, 0.1);
+            border-radius: 10px;
+            border-left: 4px solid var(--primary-color);
+            font-size: 0.9rem;
+            color: var(--text-dark);
+        }
+
+        /* Content Pages */
+        .content-page {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .page-title {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .page-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-dark);
+        }
+
+        .page-content h2 {
+            color: var(--primary-color);
+            margin: 2rem 0 1rem 0;
+            font-size: 2rem;
+        }
+
+        .page-content h3 {
+            color: var(--accent-color);
+            margin: 1.5rem 0 1rem 0;
+            font-size: 1.5rem;
+        }
+
+        .contact-info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .contact-icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, var(--text-dark), #1a1a1a);
+            color: white;
+            padding: 4rem 2rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+        }
+
+        .footer-section h3 {
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .footer-section p, .footer-section li {
+            color: #ccc;
+            line-height: 1.8;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: #ccc;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            display: inherit;
+            padding: 0.2rem 0;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-color);
+            transform: translateX(5px);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+
+        .social-icon:hover {
+            background: var(--accent-color);
+            transform: translateY(-3px) scale(1.1);
+        }
+
+        .contact-info {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .contact-info:hover {
+            transform: translateX(5px);
+        }
+
+        .contact-info i {
+            color: var(--accent-color);
+            width: 20px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #333;
+            margin-top: 2rem;
+            color: #999;
+        }
+
+        /* No Results Message */
+        .no-results {
+            text-align: center;
+            padding: 4rem 2rem;
+            color: var(--text-light);
+            font-size: 1.2rem;
+        }
+
+        .no-results i {
+            font-size: 4rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+
+        /* Success Modal */
+        .success-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 4000;
+            backdrop-filter: blur(5px);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .success-content {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 122, 204, 0.3); /* Blue shadow for success */
+            max-width: 400px;
+            width: 90%;
+            animation: fadeInScale 0.3s ease-out;
+        }
+
+        .success-content .icon {
+            font-size: 4rem;
+            color: var(--whatsapp-green);
+            margin-bottom: 1.5rem;
+            animation: bounceIn 0.6s ease-out;
+        }
+
+        .success-content h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .success-content p {
+            font-size: 1.1rem;
+            color: var(--text-dark);
+            margin-bottom: 2rem;
+        }
+
+        .success-content button {
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .success-content button:hover {
+            background: var(--accent-color);
+            transform: scale(1.05);
+        }
+
+        @keyframes fadeInScale {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes bounceIn {
+            0% { transform: scale(0.1); opacity: 0; }
+            60% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(1); }
+        }
+
+
+        /* Mobile Responsive */
+        @media (max-width: 800px) {
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+                flex-direction: column;
+                justify-content: start;
+                align-items: center;
+                padding-top: 2rem;
+                transition: left 0.3s ease;
+            }
+
+            .nav-links.active {
+                left: 0;
+            }
+
+            .nav-links li {
+                margin: 1rem 0;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .features-title, .section-title, .cta-content h2 {
+                font-size: 2rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .popular-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .testimonials-grid {
+                /* Override previous mobile styles */
+                flex-direction: row; /* Display cards horizontally */
+                flex-wrap: nowrap; /* Prevent wrapping to the next line */
+                overflow-x: auto; /* Enable horizontal scrolling */
+                -webkit-overflow-scrolling: touch; /* Smooth scrolling on iOS */
+                scroll-snap-type: x mandatory; /* Snap to cards */
+                justify-content: flex-start; /* Align items to the start */
+                align-items: stretch; /* Ensure cards stretch to fill height if needed */
+                padding-bottom: 1rem; /* Add some padding for scrollbar if visible */
+            }
+
+            .testimonial-card {
+                flex: 0 0 85%; /* Adjust width for mobile view, e.g., 85% of viewport width */
+                min-width: 280px; /* Ensure a minimum width */
+                scroll-snap-align: start; /* Snap to the start of each card */
+                margin-right: 1.5rem; /* Add margin between cards */
+                margin-bottom: 0; /* Remove bottom margin as they are now horizontal */
+            }
+
+            .testimonial-card:last-child {
+                margin-right: 1rem; /* Adjust last card margin to prevent excessive space */
+            }
+
+            .testimonials-carousel-wrapper {
+                padding: 0 1rem; /* Add some padding to the wrapper for better visual on mobile */
+            }
+
+            .carousel-arrow {
+                /* Keep display: none; for arrows on mobile if you want swipe only */
+                display: none;
+            }
+
+            .cta-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .cta-buttons {
+                justify-content: center;
+            }
+
+            .primary-cta-btn, .secondary-cta-btn {
+                flex: 1;
+                min-width: 150px;
+            }
+
+            .floating-snacks {
+                width: 150px;
+                height: 150px;
+            }
+
+            .snack-icon {
+                width: 45px;
+                height: 45px;
+                font-size: 1.2rem;
+            }
+
+            .search-bar {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .search-input-wrapper {
+                min-width: 100%;
+            }
+
+            .category-filter, .sort-filter {
+                width: 100%;
+            }
+
+            .category-tabs {
+                justify-content: flex-start;
+                overflow-x: auto;
+                padding-bottom: 1rem;
+            }
+
+            .page-title {
+                font-size: 2rem;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .pagination-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .pagination-numbers {
+                justify-content: center;
+            }
+
+            .product-detail {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .product-detail-image {
+                height: 300px;
+            }
+
+            .product-detail-title {
+                font-size: 2rem;
+            }
+
+            .gram-selector {
+                flex-direction: column;
+                gap: 0.5rem;
+            }
+
+            .gram-option {
+                min-width: auto;
+            }
+
+            .detail-actions {
+                flex-direction: column;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .social-icons {
+                justify-content: center;
+            }
+
+            .contact-info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info {
+                justify-content: center;
+            }
+
+            nav {
+                padding: 1rem;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+
+            .related-grid {
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+
+            .cart-content, .customer-content {
+                width: 95%;
+                padding: 1rem;
+            }
+
+            .products {
+                padding: 40px 1rem 20px;
+            }
+
+            .content-page {
+                padding: 2rem 1rem;
+            }
+
+            .product-pricing {
+                flex-direction: column;
+                gap: 1rem;
+                align-items: flex-start;
+            }
+
+            .form-actions {
+                flex-direction: column;
+            }
+
+            /* Adjust cart item layout for smaller screens */
+            .cart-item {
+                flex-wrap: wrap;
+                justify-content: space-between;
+            }
+
+            .cart-item-info {
+                width: 100%;
+                margin-bottom: 0.5rem;
+            }
+
+            .quantity-controls {
+                margin: 0;
+                order: 2; /* Move quantity controls below info */
+            }
+
+            .cart-item-total-price {
+                margin-left: auto;
+                order: 1; /* Keep total price on the right */
+            }
+
+            .remove-item-btn {
+                position: static; /* Allow button to flow naturally */
+                margin-left: auto;
+                order: 3;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .product-card {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        .product-card:nth-child(even) {
+            animation-delay: 0.1s;
+        }
+
+        .product-card:nth-child(odd) {
+            animation-delay: 0.2s;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 4rem 2rem;
+        }
+
+        .spinner {
+            border: 4px solid var(--secondary-color);
+            border-top: 4px solid var(--primary-color);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Additional Mobile Responsive Improvements */
+        @media (max-width: 480px) {
+            .hero {
+                padding: 60px 1rem;
+            }
+            
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .search-filter-section {
+                padding: 1rem;
+            }
+            
+            .pagination-btn {
+                padding: 0.6rem 1rem;
+                font-size: 0.9rem;
+            }
+            
+            .page-number {
+                min-width: 40px;
+                height: 40px;
+                font-size: 0.9rem;
+            }
+            
+            .cart-content, .customer-content {
+                padding: 1rem 0.5rem;
+            }
+            
+            footer {
+                padding: 2rem 1rem 1rem;
+            }
+
+            .hero-element.mandala {
+                width: 100px;
+                height: 100px;
+            }
+            .hero-element.circle-large {
+                width: 150px;
+                height: 150px;
+            }
+            .hero-element.circle-small {
+                width: 60px;
+                height: 60px;
+            }
+            .hero-element.triangle {
+                border-left: 50px solid transparent;
+                border-right: 50px solid transparent;
+                border-bottom: 90px solid var(--decoration-color-2);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo" onclick="showPage('home')">
+                <i class="fas fa-store"></i>
+                Gujarat Farsan
+            </div>
+            <ul class="nav-links">
+                <li><a onclick="showPage('home')"><i class="fas fa-home"></i> Home</a></li>
+                <li><a onclick="showPage('products')"><i class="fas fa-shopping-bag"></i> Products</a></li>
+                <li><a onclick="showPage('about')"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a onclick="showPage('contact')"><i class="fas fa-phone"></i> Contact</a></li>
+            </ul>
+            <button class="cart-btn" onclick="toggleCart()">
+                <i class="fas fa-shopping-cart"></i> Cart
+                <span class="cart-count">0</span>
+            </button>
+            <button class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+        </nav>
+    </header>
+
+    <div class="page-container">
+        <!-- Home Page -->
+        <div id="homePage">
+            <section class="hero">
+                <div class="hero-overlay"></div>
+                <div class="hero-carousel" id="heroCarousel">
+                    <!-- Carousel images will be loaded here by JS -->
+                </div>
+                <div class="hero-element mandala"></div>
+                <div class="hero-element circle-large"></div>
+                <div class="hero-element circle-small"></div>
+                <div class="hero-element triangle"></div>
+
+                <div class="hero-content">
+                    <h1>આવો ગુજરાતી ફરસાણની મજા લો! <img src="IMG/Snack Logo.png" height="50px" width="50px" alt=""></h1>
+                    <p>Experience the authentic taste of traditional Gujarati namkeen and farsan, made with love and finest ingredients</p>
+                    <button class="cta-btn" onclick="showPage('products')">
+                        <i class="fas fa-shopping-bag"></i> Order Now
+                    </button>
+                </div>
+            </section>
+
+            <!-- Features Section -->
+            <section class="features-section">
+                <div class="features-container">
+                    <h2 class="features-title">Why Choose Gujarat Farsan?</h2>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-decoration"></div>
+                            <div class="feature-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3>100% Pure & Natural</h3>
+                            <p>Made with fresh ingredients and traditional recipes without any artificial preservatives or colors</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-decoration"></div>
+                            <div class="feature-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <h3>Authentic Taste</h3>
+                            <p>Time-tested recipes passed down through generations, maintaining the original Gujarati flavors</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-decoration"></div>
+                            <div class="feature-icon">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <h3>Fresh Delivery</h3>
+                            <p>Quick delivery across Vadodara with special packaging to ensure freshness and quality</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-decoration"></div>
+                            <div class="feature-icon">
+                                <i class="fas fa-hand-holding-heart"></i>
+                            </div>
+                            <h3>Made with Love</h3>
+                            <p>Each product is crafted with care by experienced artisans who understand traditional cooking</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Popular Products Section -->
+            <section class="popular-products">
+                <div class="popular-container">
+                    <h2 class="section-title">Customer Favorites</h2>
+                    <p class="section-subtitle">Our most loved traditional farsan that customers can't get enough of</p>
+                    <div class="popular-grid" id="popularProductsGrid">
+                        <!-- Popular products will be loaded here -->
+                    </div>
+                    <div class="view-all-container">
+                        <button class="view-all-btn" onclick="showPage('products')">
+                            <i class="fas fa-th-large"></i> View All Products
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats Section -->
+            <section class="stats-section">
+                <div class="stats-container">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-decoration"></div>
+                            <div class="stat-number" id="yearsExperience" data-target="5">0</div>
+                            <div class="stat-label">Years of Experience</div>
+                            <div class="stat-icon"><i class="fas fa-calendar-alt"></i></div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-decoration"></div>
+                            <div class="stat-number" id="varietiesAvailable" data-target="50">0</div>
+                            <div class="stat-label">Varieties Available</div>
+                            <div class="stat-icon"><i class="fas fa-cookie-bite"></i></div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-decoration"></div>
+                            <div class="stat-number" id="happyCustomers" data-target="10">0</div>
+                            <div class="stat-label">Happy Customers</div>
+                            <div class="stat-icon"><i class="fas fa-users"></i></div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-decoration"></div>
+                            <div class="stat-number" id="vegetarianProducts" data-target="100">100%</div>
+                            <div class="stat-label">Vegetarian Products</div>
+                            <div class="stat-icon"><i class="fas fa-seedling"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials Section -->
+            <section class="testimonials-section">
+                <div class="testimonials-container">
+                    <h2 class="section-title">What Our Customers Say</h2>
+                    <div class="testimonials-carousel-wrapper">
+                        <div class="testimonials-grid" id="testimonialsGrid">
+                            <div class="testimonial-card">
+                                <div class="testimonial-decoration"></div>
+                                <div class="testimonial-stars">★★★★★</div>
+                                <p class="testimonial-text">"The best khakhra I've tasted outside of my grandmother's kitchen! The quality and taste are absolutely authentic."</p>
+                                <div class="testimonial-author">- Priya Patel, Vadodara</div>
+                            </div>
+                            <div class="testimonial-card">
+                                <div class="testimonial-decoration"></div>
+                                <div class="testimonial-stars">★★★★★</div>
+                                <p class="testimonial-text">"Gujarat Farsan has become our family's go-to for all occasions. Fresh, tasty, and delivered right to our door!"</p>
+                                <div class="testimonial-author">- Rajesh Shah, Alkapuri</div>
+                            </div>
+                            <div class="testimonial-card">
+                                <div class="testimonial-decoration"></div>
+                                <div class="testimonial-stars">★★★★★</div>
+                                <p class="testimonial-text">"Living abroad, this is my taste of home. The packaging keeps everything fresh and the flavors are just perfect."</p>
+                                <div class="testimonial-author">- Meera Joshi, USA</div>
+                            </div>
+                            <div class="testimonial-card">
+                                <div class="testimonial-decoration"></div>
+                                <div class="testimonial-stars">★★★★★</div>
+                                <p class="testimonial-text">"Absolutely love the Dhokla! It's so soft and fresh, just like homemade. A true taste of Gujarat."</p>
+                                <div class="testimonial-author">- Anjali Sharma, Mumbai</div>
+                            </div>
+                            <div class="testimonial-card">
+                                <div class="testimonial-decoration"></div>
+                                <div class="testimonial-stars">★★★★★</div>
+                                <p class="testimonial-text">"The Fafda and Jalebi combo is a weekend ritual for us. Gujarat Farsan never disappoints with its authentic flavors."</p>
+                                <div class="testimonial-author">- Sanjay Mehta, Ahmedabad</div>
+                            </div>
+                        </div>
+                        <button class="carousel-arrow left" onclick="scrollTestimonials(-1)"><i class="fas fa-chevron-left"></i></button>
+                        <button class="carousel-arrow right" onclick="scrollTestimonials(1)"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Call to Action Section -->
+            <section class="cta-section">
+                <div class="cta-decoration top-left"></div>
+                <div class="cta-decoration bottom-right"></div>
+                <div class="cta-container">
+                    <div class="cta-content">
+                        <h2>Ready to Experience Authentic Gujarati Flavors?</h2>
+                        <p>Join thousands of satisfied customers who trust Gujarat Farsan for their daily snacking needs</p>
+                        <div class="cta-buttons">
+                            <button class="primary-cta-btn" onclick="showPage('products')">
+                                <i class="fas fa-shopping-cart"></i> Shop Now
+                            </button>
+                            <button class="secondary-cta-btn" onclick="showPage('contact')">
+                                <i class="fas fa-phone"></i> Contact Us
+                            </button>
+                        </div>
+                    </div>
+                    <div class="cta-image">
+                        <div class="floating-snacks">
+                            <div class="snack-icon"><i class="fas fa-cookie-bite"></i></div>
+                            <div class="snack-icon"><i class="fas fa-seedling"></i></div>
+                            <div class="snack-icon"><i class="fas fa-pepper-hot"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Products Page -->
+        <div id="productsPage" class="hidden">
+            <div class="search-filter-section">
+                <div class="search-container">
+                    <div class="search-bar">
+                        <div class="search-input-wrapper">
+                            <i class="fas fa-search search-icon"></i>
+                            <input type="text" class="search-input" placeholder="Search for delicious farsan..." 
+                                   oninput="searchProducts(this.value)">
+                        </div>
+                        <select class="category-filter" onchange="filterByCategory(this.value)">
+                            <option value="">All Categories</option>
+                            <option value="snacks">Snacks</option>
+                            <option value="mix">Mix</option>
+                            <option value="fresh">Fresh</option>
+                            <option value="sweets">Sweets</option>
+                        </select>
+                        <select class="sort-filter" onchange="sortProducts(this.value)">
+                            <option value="">Sort By</option>
+                            <option value="name-asc">Name (A-Z)</option>
+                            <option value="name-desc">Name (Z-A)</option>
+                            <option value="price-low">Price (Low to High)</option>
+                            <option value="price-high">Price (High to Low)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="category-tabs">
+                        <button class="category-tab active" onclick="filterByCategory('', this)">
+                            <i class="fas fa-th-large"></i> All
+                        </button>
+                        <button class="category-tab" onclick="filterByCategory('snacks', this)">
+                            <i class="fas fa-cookie-bite"></i> Snacks
+                        </button>
+                       
+                        <button class="category-tab" onclick="filterByCategory('mix', this)">
+                            <i class="fas fa-blender"></i> Mix
+                        </button>
+                        <button class="category-tab" onclick="filterByCategory('fresh', this)">
+                            <i class="fas fa-seedling"></i> Fresh
+                        </button>
+                        <button class="category-tab" onclick="filterByCategory('sweets', this)">
+                            <i class="fas fa-candy-cane"></i> Sweets
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <section class="products">
+                <h2 class="section-title">Our Delicious Products</h2>
+                <div class="product-grid" id="productGrid">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+                
+                <!-- Pagination -->
+                <div class="pagination-container" id="paginationContainer">
+                    <button class="pagination-btn" id="prevBtn" onclick="changePage(-1)">
+                        <i class="fas fa-chevron-left"></i> Previous
+                    </button>
+                    
+                    <div class="pagination-numbers" id="paginationNumbers"></div>
+                    
+                    <button class="pagination-btn" id="nextBtn" onclick="changePage(1)">
+                        Next <i class="fas fa-chevron-right"></i>
+                    </button>
+                    
+                    <div class="pagination-info" id="paginationInfo">
+                        Showing 1-10 of 50 products
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Product Detail Page -->
+        <div id="productDetailPage" class="content-page hidden">
+            <div class="product-detail">
+                <div class="product-detail-image" id="productDetailImage"></div>
+                <div class="product-detail-info">
+                    <h1 class="product-detail-title" id="productDetailTitle"></h1>
+                    <p class="product-detail-description" id="productDetailDescription"></p>
+                    
+                    <div class="product-detail-pricing">
+                        <div class="gram-selector" id="gramSelector"></div>
+                        <div class="current-price" id="currentPrice">₹120</div>
+                    </div>
+
+                    <div class="detail-actions">
+                        <button class="detail-add-to-cart" id="detailAddToCart">
+                            <i class="fas fa-cart-plus"></i> Add to Cart
+                        </button>
+                        <button class="back-btn" onclick="showPage('products')">
+                            <i class="fas fa-arrow-left"></i> Back
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="related-products">
+                <h2 class="related-title">Related Products</h2>
+                <div class="related-grid" id="relatedGrid"></div>
+            </div>
+        </div>
+
+        <!-- About Page -->
+        <div id="aboutPage" class="content-page hidden">
+            <h1 class="page-title">About Gujarat Farsan</h1>
+            <div class="page-content">
+                <p>Welcome to Gujarat Farsan, where tradition meets taste in every bite. Since 1985, we have been the trusted name for authentic Gujarati farsan and namkeen, bringing the rich culinary heritage of Gujarat to food lovers everywhere.</p>
+
+                <h2><i class="fas fa-history"></i> Our Story</h2>
+                <p>Founded by Shri Ramesh Patel in the bustling streets of Vadodara, Gujarat Farsan began as a small family business with a simple mission: to preserve and share the authentic flavors of traditional Gujarati cuisine. What started as a modest shop selling homemade khakhra and gathiya has grown into a beloved brand trusted by thousands of families.</p>
+
+                <h3>Our Heritage</h3>
+                <p>Our recipes have been passed down through generations, carefully preserved and perfected over decades. Each product is made using traditional methods and the finest ingredients sourced directly from Gujarat's agricultural heartlands. We believe that great taste comes from great ingredients and time-honored techniques.</p>
+
+                <h2><i class="fas fa-award"></i> Our Commitment</h2>
+                <p>Quality is not just a promise at Gujarat Farsan - it's our legacy. Every product undergoes rigorous quality checks, from ingredient selection to final packaging. We use no artificial preservatives, ensuring that you get the pure, authentic taste that Gujarat is famous for.</p>
+
+                <h3>What Makes Us Special</h3>
+                <ul style="margin: 1rem 0; padding-left: 2rem;">
+                    <li>100% vegetarian products made with traditional recipes</li>
+                    <li>Fresh ingredients sourced directly from Gujarat farms</li>
+                    <li>Hygienic preparation in state-of-the-art facilities</li>
+                    <li>No artificial colors, flavors, or preservatives</li>
+                    <li>Expert craftsmen with decades of experience</li>
+                </ul>
+
+                <h2><i class="fas fa-users"></i> Our Family</h2>
+                <p>Today, Gujarat Farsan is run by the third generation of the Patel family, with over 50 skilled artisans who share our passion for authentic Gujarati cuisine. Each team member brings years of expertise and a deep understanding of traditional cooking methods.</p>
+
+                <p>We're not just a business - we're a family dedicated to bringing the warmth and flavor of Gujarat to your table. Every package we send carries with it our commitment to quality, authenticity, and the love that goes into traditional Gujarati cooking.</p>
+            </div>
+        </div>
+
+        <!-- Contact Page -->
+        <div id="contactPage" class="content-page hidden">
+            <h1 class="page-title">Contact Us</h1>
+            <div class="page-content">
+                <p style="text-align: center; font-size: 1.2rem; margin-bottom: 3rem;">Get in touch with us for orders, queries, or just to say hello!</p>
+
+                <div class="contact-info-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Visit Our Store</h3>
+                        <p><strong>Gujarat Farsan</strong><br>
+                        123 Farsan Street, Alkapuri<br>
+                        Vadodara, Gujarat - 390001<br>
+                        India</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Call Us</h3>
+                        <p><strong>Phone:</strong> +91 98765 43210<br>
+                        <strong>Landline:</strong> 0265-2345678<br>
+                        <strong>WhatsApp:</strong> +91 98765 43210</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email Us</h3>
+                        <p><strong>General:</strong> info@gujaratfarsan.com<br>
+                        <strong>Orders:</strong> orders@gujaratfarsan.com<br>
+                        <strong>Support:</strong> support@gujaratfarsan.com</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Business Hours</h3>
+                        <p><strong>Monday - Sunday:</strong><br>
+                        8:00 AM - 10:00 PM<br>
+                        <strong>Festivals:</strong> 9:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+
+                <h2><i class="fas fa-truck"></i> Delivery Information</h2>
+                <p>We deliver fresh farsan across Vadodara and surrounding areas. For bulk orders or special occasions, please call us at least 24 hours in advance. We also ship nationwide with proper packaging to ensure freshness.</p>
+
+                <h3>Delivery Areas</h3>
+                <ul style="margin: 1rem 0; padding-left: 2rem;">
+                    <li>Free delivery within 10km radius of our store</li>
+                    <li>Same-day delivery for orders placed before 2 PM</li>
+                    <li>Nationwide shipping available (charges apply)</li>
+                    <li>Special arrangements for bulk orders and events</li>
+                </ul>
+
+                <h2><i class="fas fa-heart"></i> Follow Us</h2>
+                <p>Stay connected with us on social media for the latest updates, special offers, and mouth-watering photos of our fresh farsan!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2 class="cart-title"><i class="fas fa-shopping-cart"></i> Your Cart</h2>
+                <button class="close-cart" onclick="toggleCart()">&times;</button>
+            </div>
+            <div id="cartItems"></div>
+            <div class="cart-total" id="cartTotal">Total: ₹0</div>
+            <button class="checkout-btn" onclick="showCustomerDetailsModal()">
+                <i class="fas fa-credit-card"></i> Proceed to Checkout
+            </button>
+        </div>
+    </div>
+
+    <!-- Customer Details Modal -->
+    <div class="customer-modal" id="customerModal">
+        <div class="customer-content">
+            <div class="customer-header">
+                <h2 class="customer-title"><i class="fas fa-user"></i> Customer Details</h2>
+                <p class="customer-subtitle">Please provide your details for delivery</p>
+            </div>
+            
+            <form id="customerForm">
+                <div class="form-group">
+                    <label class="form-label" for="customerName">
+                        <i class="fas fa-user"></i> Full Name <span class="required">*</span>
+                    </label>
+                    <input type="text" id="customerName" class="form-input" required 
+                           placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="customerPhone">
+                        <i class="fas fa-phone"></i> Phone Number <span class="required">*</span>
+                    </label>
+                    <input type="tel" id="customerPhone" class="form-input" required 
+                           placeholder="Enter your phone number (e.g., +91 98765 43210)">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="customerEmail">
+                        <i class="fas fa-envelope"></i> Email Address
+                    </label>
+                    <input type="email" id="customerEmail" class="form-input" 
+                           placeholder="Enter your email address (optional)">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="deliveryAddress">
+                        <i class="fas fa-map-marker-alt"></i> Delivery Address <span class="required">*</span>
+                    </label>
+                    <textarea id="deliveryAddress" class="form-textarea" required 
+                              placeholder="Enter your complete delivery address with landmark"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="deliveryTime">
+                        <i class="fas fa-clock"></i> Preferred Delivery Time
+                    </label>
+                    <select id="deliveryTime" class="form-select">
+                        <option value="">Select preferred time (optional)</option>
+                        <option value="morning">Morning (9 AM - 12 PM)</option>
+                        <option value="afternoon">Afternoon (12 PM - 4 PM)</option>
+                        <option value="evening">Evening (4 PM - 8 PM)</option>
+                        <option value="night">Night (8 PM - 10 PM)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="specialNotes">
+                        <i class="fas fa-sticky-note"></i> Special Instructions
+                    </label>
+                    <textarea id="specialNotes" class="form-textarea" 
+                              placeholder="Any special instructions for delivery (optional)"></textarea>
+                </div>
+
+                <!-- Payment Options -->
+                <div class="payment-section">
+                    <h3 class="payment-title">
+                        <i class="fas fa-credit-card"></i> Payment Options
+                    </h3>
+                    
+                    <div class="payment-options">
+                        <div class="payment-option selected" onclick="selectPayment('cod', this)">
+                            <div class="payment-icon">
+                                <i class="fas fa-money-bill-wave"></i>
+                            </div>
+                            <div class="payment-name">Cash on Delivery</div>
+                            <div class="payment-description">Pay when delivered</div>
+                        </div>
+                        <div class="payment-option" onclick="selectPayment('upi', this)">
+                            <div class="payment-icon">
+                                <i class="fas fa-qrcode"></i> <!-- Changed icon for UPI -->
+                            </div>
+                            <div class="payment-name">UPI Payment</div>
+                            <div class="payment-description">PhonePe, GPay, Paytm</div>
+                        </div>
+                    </div>
+                    
+                    <div id="upiDetails" class="upi-details">
+                        <div class="upi-info">
+                            <p><strong>UPI ID:</strong></p>
+                            <div class="upi-id" id="upiId">patelkaran46982@oksbi</div>
+                            <button class="copy-btn" onclick="copyUpiId()">
+                                <i class="fas fa-copy"></i> Copy UPI ID
+                            </button>
+                            <p style="margin-top: 0.5rem; font-size: 0.8rem; color: var(--text-light);">
+                                After payment, please share the transaction screenshot on WhatsApp
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="payment-note">
+                        <p><strong>Note:</strong> For UPI payments, please make the payment first and then send the order details via WhatsApp along with payment confirmation. For Cash on Delivery, just send the order details.</p>
+                    </div>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h3 class="order-summary-title"><i class="fas fa-receipt"></i> Order Summary</h3>
+                    <div id="orderSummaryItems"></div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="cancel-btn" onclick="closeCustomerModal()">
+                        <i class="fas fa-times"></i> Cancel
+                    </button>
+                    <button type="submit" class="whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i> Send Order via WhatsApp
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="success-modal" id="successModal">
+        <div class="success-content">
+            <div class="icon"><i class="fas fa-check-circle"></i></div>
+            <h2>Order Placed!</h2>
+            <p>Your order has been successfully sent. We will contact you shortly to confirm the details.</p>
+            <button onclick="closeSuccessModal()">Continue Shopping</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-store"></i> Gujarat Farsan</h3>
+                <p>Bringing you the authentic taste of traditional Gujarati farsan and namkeen since 1985. Made with love, served with pride.</p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-icon" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="social-icon" title="YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-utensils"></i> Quick Links</h3>
+                <ul>
+                    <li><a onclick="showPage('home')"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a onclick="showPage('products')"><i class="fas fa-shopping-bag"></i> Products</a></li>
+                    <li><a onclick="showPage('about')"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a onclick="showPage('contact')"><i class="fas fa-phone"></i> Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-address-card"></i> Contact Info</h3>
+                <div class="contact-info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>123 Farsan Street, Vadodara, Gujarat</span>
+                </div>
+                <div class="contact-info">
+                    <i class="fas fa-phone"></i>
+                    <span>+91 98765 43210</span>
+                </div>
+                <div class="contact-info">
+                    <i class="fas fa-envelope"></i>
+                    <span>info@gujaratfarsan.com</span>
+                </div>
+                <div class="contact-info">
+                    <i class="fas fa-clock"></i>
+                    <span>Mon-Sun: 8AM - 10PM</span>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3><i class="fas fa-tags"></i> Categories</h3>
+                <ul>
+                    <li><a onclick="filterByCategory('snacks'); showPage('products')"><i class="fas fa-cookie-bite"></i> Crispy Snacks</a></li>
+                    <li><a onclick="filterByCategory('mix'); showPage('products')"><i class="fas fa-blender"></i> Traditional Mix</a></li>
+                    <li><a onclick="filterByCategory('fresh'); showPage('products')"><i class="fas fa-seedling"></i> Fresh Items</a></li>
+                    <li><a onclick="filterByCategory('sweets'); showPage('products')"><i class="fas fa-candy-cane"></i> Sweets</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Gujarat Farsan. Made with <i class="fas fa-heart" style="color: var(--primary-color);"></i> in Gujarat | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        // CONFIGURATION - CHANGE THESE VALUES
+        const WHATSAPP_NUMBER = "917069186396"; // Replace with your actual WhatsApp number (with country code, no + sign)
+        const STORE_NAME = "Gujarat Farsan";
+        const UPI_ID = "gujaratfarsan@paytm"; // Your UPI ID
+
+        const products = [
+            { id: 1, name: "Dhokla", description: "Soft and spongy steamed cake made from gram flour, served fresh.", image: "IMG/Dhokla.jpg", pricing: {"200g":90, "500g":210, "1kg":400}, category: "fresh", isVegetarian: true },
+            { id: 2, name: "Samosa", description: "Crispy and spicy deep fried snack with potato and peas filling.", image: "IMG/Samosa.jpg", pricing: {"3pcs":30, "8pcs":70, "12pcs":100}, category: "snacks", isVegetarian: true },
+            { id: 3, name: "Chevdo", description: "Traditional Gujarati mix with peanuts, rice flakes and aromatic spices.", image: "IMG/Chevda.jpg", pricing: {"200g":150, "500g":350, "1kg":650}, category: "mix", isVegetarian: true },
+            { id: 4, name: "Fafda", description: "Crispy gram flour strips, perfect companion with chutney and jalebi.", image: "IMG/Fafda.jpg", pricing: {"200g":100, "500g":240, "1kg":450}, category: "snacks", isVegetarian: true },
+            { id: 5, name: "Jalebi", description: "Sweet deep-fried spirals soaked in saffron syrup, festival favourite.", image: "IMG/jalebi.jpeg", pricing: {"250g":150, "500g":280}, category: "sweets", isVegetarian: true },
+            { id: 6, name: "Gathiya", description: "Crunchy gram flour noodles, a beloved Gujarat specialty snack.", image: "IMG/Gathiya.png", pricing: {"250g":110, "500g":200, "1kg":380}, category: "snacks", isVegetarian: true },
+            { id: 7, name: "Bhel Puri Mix", description: "Complete bhel puri mix with puffed rice, sev, and chutneys.", image: "IMG/Bhel Puri.jpg", pricing: {"200g":80, "500g":180, "1kg":340}, category: "mix", isVegetarian: true },
+            { id: 8, name: "Khakhra", description: "Crispy roasted wheat flatbread, perfect for snacking anytime.", image: "IMG/khakhra.jpeg", pricing: {"250g":120, "500g":220, "1kg":400}, category: "snacks", isVegetarian: true },
+            { id: 9, name: "Sev Mamra", description: "Puffed rice mixed with fine sev and Gujarati spices.", image: "IMG/sev-murmura.jpg", pricing: {"200g":70, "500g":160, "1kg":300}, category: "mix", isVegetarian: true },
+            { id: 10, name: "Thepla", description: "Spiced flatbread made with fenugreek leaves and wheat flour.", image: "IMG/Thepla.jpg", pricing: {"8pcs":120, "16pcs":220, "24pcs":300}, category: "fresh", isVegetarian: true },
+            { id: 11, name: "Chakli", description: "Spiral shaped crispy snack made from rice flour and spices.", image: "IMG/Chakli.jpeg", pricing: {"200g":130, "500g":300, "1kg":580}, category: "snacks", isVegetarian: true },
+            { id: 12, name: "Dry Bhakhri", description: "Traditional hard-baked wheat crackers, perfect for travel.", image: "IMG/Dry Bhakhri.jpeg", pricing: {"200g":100, "500g":230, "1kg":430}, category: "snacks", isVegetarian: true },
+            { id: 13, name: "Mohanthal", description: "Rich gram flour sweet fudge garnished with almonds and pistachios.", image: "IMG/Mohanthal.jpg", pricing: {"250g":180, "500g":340, "1kg":650}, category: "sweets", isVegetarian: true },
+            { id: 14, name: "Undhiyu Mix", description: "Special spice mix for making authentic Undhiyu at home.", image: "IMG/Undhiyu Mix.jpeg", pricing: {"100g":60, "250g":140, "500g":260}, category: "mix", isVegetarian: true },
+            { id: 15, name: "Gujarati Thali Mix", description: "Assorted pack with khakhra, gathiya, chevdo and pickles.", image: "IMG/Gujarati Thali Mix.jpg", pricing: {"500g":280, "1kg":520, "1.5kg":750}, category: "mix", isVegetarian: true },
+            { id: 16, name: "Lilva Kachori", description: "Deep-fried pastry stuffed with spiced pigeon peas (lilva), a winter favourite.", image: "IMG/Lilva Kachori.jpg", pricing: {"3pcs":140, "6pcs":260}, category: "snacks", isVegetarian: true },
+            { id: 17, name: "Patra", description: "Steamed colocasia leaves rolled with gram flour paste, tempered with sesame.", image: "IMG/Patra.jpg", pricing: {"250g":90, "500g":170}, category: "fresh", isVegetarian: true },
+            { id: 18, name: "Handvo", description: "Savory vegetable and lentil cake with a crisp crust and soft inside.", image: "IMG/Handvo.jpg", pricing: {"250g":120, "500g":220,"1kg":400}, category: "fresh", isVegetarian: true },
+            { id: 19, name: "Khandvi", description: "Silky smooth gram flour rolls garnished with mustard seeds and coriander.", image: "IMG/Khandvi.jpeg", pricing: {"250g":90, "500g":170, "1kg":320}, category: "fresh", isVegetarian: true },
+            { id: 20, name: "Methi Gota", description: "Fenugreek fritters crunchy, flavourful and slightly bitter in a good way.", image: "IMG/Methi Gota.jpg", pricing: {"200g":110, "500g":260}, category: "snacks", isVegetarian: true },
+            { id: 21, name: "Bhajiya Mix", description: "Ready mix for crispy bhajiyas: just add water and fry!", image: "IMG/Bhajiya Mix.png", pricing: {"200g":80, "500g":180}, category: "mix", isVegetarian: true },
+            { id: 22, name: "Masala Peanuts", description: "Spicy roasted peanuts coated with a tangy masala.", image: "IMG/Masala Peanuts.jpg", pricing: {"200g":90, "500g":200}, category: "snacks", isVegetarian: true },
+            { id: 23, name: "Boondi", description: "Soft, tiny fried gram flour droplets used in sweets or savoury chaats.", image: "IMG/boondi.jpg", pricing: {"200g":70, "500g":150}, category: "mix", isVegetarian: true },
+            { id: 24, name: "Kaju Mixture", description: "A rich snack with cashews, sev and spices premium treat.", image: "IMG/Kaju Mixture.jpg", pricing: {"200g":220, "500g":500}, category: "snacks", isVegetarian: true },
+            { id: 25, name: "Shakarpara", description: "Sweet and salty mixed farsan with jaggery and spices.", image: "IMG/Shakarpara.jpg", pricing: {"200g":90, "500g":200}, category: "mix", isVegetarian: true },
+            { id: 26, name: "Chana Jor Garam", description: "Flattened spicy black chickpeas popular crunchy street snack.", image: "IMG/Chana Jor Garam.jpeg", pricing: {"200g":80, "500g":180}, category: "snacks", isVegetarian: true },
+            { id: 27, name: "Rasgulla", description: "Soft cottage-cheese dumplings soaked in light sugar syrup.", image: "IMG/Rasgulla.jpeg", pricing: {"250g":120, "500g":220}, category: "sweets", isVegetarian: true },
+            { id: 28, name: "Besan Ladoo", description: "Classic gram-flour sweet balls made with ghee and cardamom.", image: "IMG/Besan Ladoo.jpg", pricing: {"250g":140, "500g":260}, category: "sweets", isVegetarian: true },
+            { id: 29, name: "Sev", description: "Fine crunchy noodles made from gram flour multiple sizes available.", image: "IMG/sev.jpg", pricing: {"200g":70, "500g":160}, category: "mix", isVegetarian: true },
+            { id: 30, name: "Garlic Gathiya", description: "Gathiya infused with garlic flavour for an extra kick.", image: "IMG/Garlic Gathiya.jpg", pricing: {"250g":130, "500g":280}, category: "snacks", isVegetarian: true },
+            { id: 31, name: "Khandvi Rolls", description: "Mini khandvi rolls with extra tempering and coconut.", image: "IMG/Khandvi Rolls.jpg ", pricing: {"200g":100, "400g":180}, category: "fresh", isVegetarian: true },
+            { id: 32, name: "Puran Poli", description: "Sweet flatbread stuffed with jaggery and lentil filling.", image: "IMG/Puran Poli.jpg", pricing: {"2pcs":120, "4pcs":220}, category: "sweets", isVegetarian: true },
+            { id: 33, name: "Aloo Bhujia", description: "Crispy spiced potato sev light and addictive.", image: "IMG/Aloo-Bhujia.jpg", pricing: {"200g":90, "500g":200}, category: "mix", isVegetarian: true },
+            { id: 34, name: "Tilgul Laddu", description: "Sesame and jaggery sweet bites, popular during Makar Sankranti.", image: "IMG/Tilgul laddu.jpg", pricing: {"200g":110, "500g":260}, category: "sweets", isVegetarian: true },
+            { id: 35, name: "Modak", description: "sweet filling, typically made from jaggery and freshly grated coconut, enclosed in a soft dough of rice flour or wheat flour.", image: "IMG/Modak.jpg", pricing: {"100g":60, "250g":140}, category: "sweets", isVegetarian: true },
+            { id: 36, name: "Gond Laddu", description: "Energy laddus made with edible gum, nuts and ghee.", image: "IMG/Gond Laddu.jpg", pricing: {"250g":200, "500g":380}, category: "sweets", isVegetarian: true },
+            { id: 37, name: "Nylon Sev", description: "Very fine sev used in chaats and garnishes.", image: "IMG/Nylon Sev.jpg", pricing: {"200g":80, "500g":170}, category: "mix", isVegetarian: true },
+            { id: 38, name: "Methi Thepla", description: "Variant of thepla with fenugreek and spices.", image: "IMG/Thepla.jpg", pricing: {"8pcs":140, "16pcs":260}, category: "fresh", isVegetarian: true },
+            { id: 39, name: "Aam Papad", description: "Sweet and tangy mango leather made from ripe mango pulp.", image: "IMG/Aam Papad.jpg", pricing: {"200g":120, "500g":300}, category: "sweets", isVegetarian: true },
+            { id: 40, name: "Kachori Mix", description: "Ready kachori mix for quick homemade kachoris.", image: "IMG/Kachori Mix.png", pricing: {"200g":80, "500g":180}, category: "mix", isVegetarian: true },
+            { id: 41, name: "Dabeli Mix", description: "Spiced potato mix for making popular dabeli street snack.", image: "IMG/Dabeli Mix.jpg", pricing: {"200g":90, "500g":200}, category: "mix", isVegetarian: true },
+            { id: 42, name: "Mawa Cake", description: "Rich milk-solid cake topped with dry fruits.", image: "IMG/Mawa Cake.jpg", pricing: {"slice":60, "whole":450}, category: "sweets", isVegetarian: true },
+            { id: 43, name: "Chikki", description: "Crunchy jaggery and nut brittle classic Indian sweet.", image: "IMG/Chikki.jpg", pricing: {"200g":90, "500g":200}, category: "sweets", isVegetarian: true },
+            { id: 44, name: "Elaichi Cookies", description: "Cardamom-flavoured crisp cookies for tea time.", image: "IMG/Elaichi Cookies.png", pricing: {"200g":120, "500g":280}, category: "sweets", isVegetarian: true },
+            { id: 45, name: "Papdi", description: "Crispy fried discs used in sev puri and chaat.", image: "IMG/Papdi.jpg", pricing: {"200g":70, "500g":160}, category: "mix", isVegetarian: true },
+            { id: 46, name: "Sukhdi", description: "Wheat-jaggery fudge with ghee and nuts.", image: "IMG/sukhdi.jpg", pricing: {"250g":150, "500g":280}, category: "sweets", isVegetarian: true },
+            { id: 47, name: "Chorafali", description: "Light crispy diamond-shaped farsan pieces.", image: "IMG/chorafali.jpg", pricing: {"200g":80, "500g":180}, category: "snacks", isVegetarian: true },
+            { id: 48, name: "Stuffed Peppers (Mirchi Bhajji)", description: "Spicy stuffed peppers coated in gram flour and fried.", image: "IMG/Stuffed Peppers (Mirchi Bhajji).jpg", pricing: {"4pcs":120, "8pcs":220}, category: "snacks", isVegetarian: true },
+            { id: 49, name: "Nankhatai", description: "Traditional Indian shortbread cookies, slightly crumbly.", image: "IMG/Nankhatai.jpg", pricing: {"6pcs":120, "12pcs":220}, category: "sweets", isVegetarian: true },
+            { id: 50, name: "Pickle (Limbu Achar)", description: "Tangy lemon pickle made with traditional spices.", image: "IMG/Pickle (Limbu Achar).jpg", pricing: {"200g":90, "500g":200}, category: "mix", isVegetarian: true }
+        ];
+
+        // Hero Carousel Images (Add more as needed)
+        const heroCarouselImages = [
+            "IMG/Dhokla.jpg", // Replace with actual image paths
+            "IMG/Modak.jpg",
+            "IMG/Mawa Cake.jpg"
+        ];
+
+        let cart = [];
+        let filteredProducts = [...products];
+        let currentSearchTerm = '';
+        let currentCategory = '';
+        let currentSort = '';
+        let currentProduct = null;
+        let selectedPaymentMethod = 'cod';
+        
+        // Pagination variables
+        const ITEMS_PER_PAGE = 10;
+        let currentPage = 1;
+        let totalPages = 1;
+
+        let currentTestimonialIndex = 0;
+        const testimonialScrollAmount = 300; // Adjust based on card width + gap
+
+        // Real-time counters
+        const BASE_HAPPY_CUSTOMERS = 4; // Starting number for happy customers
+        let happyCustomersCount = parseInt(localStorage.getItem('happyCustomersCount')) || BASE_HAPPY_CUSTOMERS;
+
+        function showPage(pageName) {
+            // Hide all pages
+            document.querySelectorAll('#homePage, #productsPage, #productDetailPage, #aboutPage, #contactPage').forEach(page => {
+                page.classList.add('hidden');
+            });
+            
+            // Show requested page
+            if (pageName === 'home') {
+                document.getElementById('homePage').classList.remove('hidden');
+                startHeroCarousel(); // Start carousel on home page
+                updateHomeStats(); // Update stats on home page load
+                animateStatsOnScroll(); // Re-initialize stat animation
+            } else if (pageName === 'products') {
+                document.getElementById('productsPage').classList.remove('hidden');
+                if (filteredProducts.length === products.length) {
+                    applyFilters();
+                }
+                stopHeroCarousel(); // Stop carousel when leaving home page
+            } else if (pageName === 'about') {
+                document.getElementById('aboutPage').classList.remove('hidden');
+                stopHeroCarousel();
+            } else if (pageName === 'contact') {
+                document.getElementById('contactPage').classList.remove('hidden');
+                stopHeroCarousel();
+            }
+            
+            // Close mobile menu
+            document.querySelector('.nav-links').classList.remove('active');
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        // Hero Carousel Logic
+        let heroCarouselInterval;
+        let currentHeroImageIndex = 0;
+
+        function loadHeroCarouselImages() {
+            const carouselContainer = document.getElementById('heroCarousel');
+            carouselContainer.innerHTML = heroCarouselImages.map((imgSrc, index) => `
+                <img src="${imgSrc}" class="carousel-image ${index === 0 ? 'active' : ''}" alt="Farsan Image ${index + 1}">
+            `).join('');
+        }
+
+        function startHeroCarousel() {
+            stopHeroCarousel(); // Clear any existing interval
+            heroCarouselInterval = setInterval(() => {
+                const images = document.querySelectorAll('.hero-carousel .carousel-image');
+                images[currentHeroImageIndex].classList.remove('active');
+                currentHeroImageIndex = (currentHeroImageIndex + 1) % images.length;
+                images[currentHeroImageIndex].classList.add('active');
+            }, 5000); // Change image every 5 seconds
+        }
+
+        function stopHeroCarousel() {
+            clearInterval(heroCarouselInterval);
+        }
+
+
+        function loadPopularProducts() {
+            // Select popular products (first 6 products as examples)
+            const popularProducts = products.slice(0, 6);
+            const popularGrid = document.getElementById('popularProductsGrid');
+            
+            popularGrid.innerHTML = popularProducts.map(product => {
+                const firstWeight = Object.keys(product.pricing)[0];
+                const firstPrice = product.pricing[firstWeight];
+                
+                return `
+                    <div class="product-card">
+                        <div class="product-decoration"></div>
+                        <div class="product-image">
+                            <img src="${product.image}" alt="${product.name}" 
+                                 onerror="this.src='https://via.placeholder.com/400x300/FFD580/E85C0D?text=${encodeURIComponent(product.name)}';">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">${product.name}</h3>
+                            <p class="product-description">${product.description.substring(0, 60)}...</p>
+                            <div class="product-price">From ₹${firstPrice}</div>
+                            <button class="view-product" onclick="showProductDetail(${product.id})">
+                                <i class="fas fa-eye"></i> View Details
+                            </button>
+                            <button class="add-to-cart" onclick="addToCart(${product.id}, '${firstWeight}', ${firstPrice})">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function showProductDetail(productId) {
+            currentProduct = products.find(p => p.id === productId);
+            if (!currentProduct) return;
+
+            // Show product detail page
+            showPage('productDetail');
+            document.getElementById('productDetailPage').classList.remove('hidden');
+            
+            // Populate product details
+            document.getElementById('productDetailTitle').textContent = currentProduct.name;
+            document.getElementById('productDetailDescription').textContent = currentProduct.description;
+            
+            const detailImage = document.getElementById('productDetailImage');
+            detailImage.innerHTML = `<img src="${currentProduct.image}" alt="${currentProduct.name}" onerror="this.src='https://via.placeholder.com/400x400/FFD580/E85C0D?text=${encodeURIComponent(currentProduct.name)}';">`;
+            
+            // Create gram selector
+            const gramSelector = document.getElementById('gramSelector');
+            const weights = Object.keys(currentProduct.pricing);
+            gramSelector.innerHTML = weights.map((weight, index) => `
+                <div class="gram-option ${index === 0 ? 'selected' : ''}" onclick="selectGramOption(this, '${weight}', ${currentProduct.pricing[weight]})">
+                    <div class="gram-weight">${weight}</div>
+                    <div class="gram-price">₹${currentProduct.pricing[weight]}</div>
+                </div>
+            `).join('');
+            
+            // Set initial price
+            document.getElementById('currentPrice').textContent = `₹${currentProduct.pricing[weights[0]]}`;
+            
+            // Set up add to cart button
+            const addToCartBtn = document.getElementById('detailAddToCart');
+            addToCartBtn.setAttribute('onclick', `addToCartFromDetail('${weights[0]}', ${currentProduct.pricing[weights[0]]})`);
+            
+            // Load related products
+            loadRelatedProducts(currentProduct.category, currentProduct.id);
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+
+        function selectGramOption(element, weight, price) {
+            document.querySelectorAll('.gram-option').forEach(opt => opt.classList.remove('selected'));
+            element.classList.add('selected');
+            document.getElementById('currentPrice').textContent = `₹${price}`;
+            document.getElementById('detailAddToCart').setAttribute('onclick', `addToCartFromDetail('${weight}', ${price})`);
+        }
+
+        function addToCartFromDetail(weight, price) {
+            addToCart(currentProduct.id, weight, price);
+        }
+
+        function loadRelatedProducts(category, excludeId) {
+            const relatedProducts = products.filter(p => p.category === category && p.id !== excludeId).slice(0, 4);
+            const relatedGrid = document.getElementById('relatedGrid');
+            
+            relatedGrid.innerHTML = relatedProducts.map(product => {
+                const firstWeight = Object.keys(product.pricing)[0];
+                const firstPrice = product.pricing[firstWeight];
+                
+                return `
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="${product.image}" alt="${product.name}" 
+                                 onerror="this.src='https://via.placeholder.com/400x300/FFD580/E85C0D?text=${encodeURIComponent(product.name)}';">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">${product.name}</h3>
+                            <p class="product-description">${product.description.substring(0, 50)}...</p>
+                            <div class="product-price">₹${firstPrice}</div>
+                            <button class="view-product" onclick="showProductDetail(${product.id})">
+                                <i class="fas fa-eye"></i> View Details
+                            </button>
+                            <button class="add-to-cart" onclick="addToCart(${product.id}, '${firstWeight}', ${firstPrice})">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function loadProducts() {
+            const productGrid = document.getElementById('productGrid');
+            
+            if (filteredProducts.length === 0) {
+                productGrid.innerHTML = `
+                    <div class="no-results">
+                        <i class="fas fa-search"></i>
+                        <h3>No products found</h3>
+                        <p>Try adjusting your search or filter criteria</p>
+                    </div>
+                `;
+                document.getElementById('paginationContainer').style.display = 'none';
+                return;
+            }
+
+            // Calculate pagination
+            totalPages = Math.ceil(filteredProducts.length / ITEMS_PER_PAGE);
+            const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+            const endIndex = startIndex + ITEMS_PER_PAGE;
+            const currentProducts = filteredProducts.slice(startIndex, endIndex);
+
+            productGrid.innerHTML = currentProducts.map(product => {
+                const firstWeight = Object.keys(product.pricing)[0];
+                const firstPrice = product.pricing[firstWeight];
+                
+                return `
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="${product.image}" alt="${product.name}" 
+                                 onerror="this.src='https://via.placeholder.com/400x300/FFD580/E85C0D?text=${encodeURIComponent(product.name)}';">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">${product.name}</h3>
+                            <p class="product-description">${product.description.substring(0, 80)}...</p>
+                            <div class="product-pricing">
+                                <div class="gram-options">
+                                    ${Object.keys(product.pricing).map(weight => `
+                                        <button class="gram-btn ${weight === firstWeight ? 'active' : ''}" 
+                                                onclick="updateProductPrice(${product.id}, '${weight}', this)">
+                                            ${weight}
+                                        </button>
+                                    `).join('')}
+                                </div>
+                                <div class="product-price" id="price-${product.id}">₹${firstPrice}</div>
+                            </div>
+                            <button class="view-product" onclick="showProductDetail(${product.id})">
+                                <i class="fas fa-eye"></i> View Details
+                            </button>
+                            <button class="add-to-cart" onclick="addToCart(${product.id}, '${firstWeight}', ${firstPrice})">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            updatePagination();
+        }
+
+        function updatePagination() {
+            const paginationContainer = document.getElementById('paginationContainer');
+            const paginationNumbers = document.getElementById('paginationNumbers');
+            const paginationInfo = document.getElementById('paginationInfo');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+
+            if (totalPages <= 1) {
+                paginationContainer.style.display = 'none';
+                return;
+            }
+
+            paginationContainer.style.display = 'flex';
+
+            // Update prev/next buttons
+            prevBtn.classList.toggle('disabled', currentPage === 1);
+            nextBtn.classList.toggle('disabled', currentPage === totalPages);
+
+            // Update pagination info
+            const startItem = (currentPage - 1) * ITEMS_PER_PAGE + 1;
+            const endItem = Math.min(currentPage * ITEMS_PER_PAGE, filteredProducts.length);
+            paginationInfo.textContent = `Showing ${startItem}-${endItem} of ${filteredProducts.length} products`;
+
+            // Generate page numbers
+            let pageNumbers = [];
+            const maxVisiblePages = 5;
+            
+            if (totalPages <= maxVisiblePages) {
+                for (let i = 1; i <= totalPages; i++) {
+                    pageNumbers.push(i);
+                }
+            } else {
+                if (currentPage <= 3) {
+                    pageNumbers = [1, 2, 3, 4, 5];
+                } else if (currentPage >= totalPages - 2) {
+                    pageNumbers = [totalPages - 4, totalPages - 3, totalPages - 2, totalPages - 1, totalPages];
+                } else {
+                    pageNumbers = [currentPage - 2, currentPage - 1, currentPage, currentPage + 1, currentPage + 2];
+                }
+            }
+
+            paginationNumbers.innerHTML = pageNumbers.map(pageNum => `
+                <button class="page-number ${pageNum === currentPage ? 'current' : ''}" 
+                        onclick="goToPage(${pageNum})">${pageNum}</button>
+            `).join('');
+        }
+
+        function changePage(direction) {
+            const newPage = currentPage + direction;
+            if (newPage >= 1 && newPage <= totalPages) {
+                goToPage(newPage);
+            }
+        }
+
+        function goToPage(page) {
+            if (page >= 1 && page <= totalPages && page !== currentPage) {
+                currentPage = page;
+                loadProducts();
+                window.scrollTo({
+                    top: document.querySelector('.products').offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        function searchProducts(searchTerm) {
+            currentSearchTerm = searchTerm.toLowerCase();
+            currentPage = 1; // Reset to first page on search
+            applyFilters();
+        }
+
+        function filterByCategory(category, tabElement = null) {
+            currentCategory = category;
+            currentPage = 1; // Reset to first page on filter
+            
+            if (tabElement) {
+                document.querySelectorAll('.category-tab').forEach(tab => tab.classList.remove('active'));
+                tabElement.classList.add('active');
+            }
+            
+            const categorySelect = document.querySelector('.category-filter');
+            if (categorySelect) {
+                categorySelect.value = category;
+            }
+            
+            applyFilters();
+        }
+
+        function sortProducts(sortBy) {
+            currentSort = sortBy;
+            applyFilters();
+        }
+
+        function applyFilters() {
+            filteredProducts = [...products];
+            
+            if (currentSearchTerm) {
+                filteredProducts = filteredProducts.filter(product => 
+                    product.name.toLowerCase().includes(currentSearchTerm) ||
+                    product.description.toLowerCase().includes(currentSearchTerm)
+                );
+            }
+            
+            if (currentCategory) {
+                filteredProducts = filteredProducts.filter(product => 
+                    product.category === currentCategory
+                );
+            }
+            
+            if (currentSort) {
+                switch(currentSort) {
+                    case 'name-asc':
+                        filteredProducts.sort((a, b) => a.name.localeCompare(b.name));
+                        break;
+                    case 'name-desc':
+                        filteredProducts.sort((a, b) => b.name.localeCompare(a.name));
+                        break;
+                    case 'price-low':
+                        filteredProducts.sort((a, b) => {
+                            const aPrice = Math.min(...Object.values(a.pricing));
+                            const bPrice = Math.min(...Object.values(b.pricing));
+                            return aPrice - bPrice;
+                        });
+                        break;
+                    case 'price-high':
+                        filteredProducts.sort((a, b) => {
+                            const aPrice = Math.max(...Object.values(a.pricing));
+                            const bPrice = Math.max(...Object.values(b.pricing));
+                            return bPrice - aPrice;
+                        });
+                        break;
+                }
+            }
+            
+            loadProducts();
+        }
+
+        function updateProductPrice(productId, weight, button) {
+            const product = products.find(p => p.id === productId);
+            const price = product.pricing[weight];
+            
+            const card = button.closest('.product-card');
+            card.querySelectorAll('.gram-btn').forEach(btn => btn.classList.remove('active'));
+            button.classList.add('active');
+            
+            document.getElementById(`price-${productId}`).textContent = `₹${price}`;
+            
+            const addToCartBtn = card.querySelector('.add-to-cart');
+            addToCartBtn.setAttribute('onclick', `addToCart(${productId}, '${weight}', ${price})`);
+        }
+
+        function addToCart(productId, weight, price) {
+            const product = products.find(p => p.id === productId);
+            const cartKey = `${productId}-${weight}`;
+            const existingItem = cart.find(item => item.key === cartKey);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    key: cartKey,
+                    id: productId,
+                    name: product.name,
+                    weight: weight,
+                    price: price,
+                    quantity: 1
+                });
+            }
+            
+            updateCartDisplay();
+            
+            // Add animation feedback
+            const button = event.target;
+            const originalText = button.innerHTML;
+            const originalColor = button.style.background;
+            button.style.background = '#4CAF50';
+            button.innerHTML = '<i class="fas fa-check"></i> Added!';
+            setTimeout(() => {
+                button.style.background = originalColor;
+                button.innerHTML = originalText;
+            }, 1000);
+        }
+
+        function removeFromCart(key) {
+            cart = cart.filter(item => item.key !== key);
+            updateCartDisplay();
+        }
+
+        function updateQuantity(key, change) {
+            const item = cart.find(item => item.key === key);
+            if (item) {
+                item.quantity += change;
+                if (item.quantity <= 0) {
+                    removeFromCart(key);
+                } else {
+                    updateCartDisplay();
+                }
+            }
+        }
+
+        function updateCartDisplay() {
+            const cartItems = document.getElementById('cartItems');
+            const cartTotal = document.getElementById('cartTotal');
+            const cartCountElement = document.querySelector('.cart-count');
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = `
+                    <div class="empty-cart">
+                        <i class="fas fa-shopping-cart" style="font-size: 3rem; color: var(--secondary-color); margin-bottom: 1rem;"></i>
+                        <h3>Your cart is empty</h3>
+                        <p>Add some delicious farsan to get started!</p>
+                    </div>
+                `;
+                cartTotal.textContent = 'Total: ₹0';
+                cartCountElement.textContent = '0';
+                return;
+            }
+
+            cartItems.innerHTML = cart.map(item => `
+                <div class="cart-item">
+                    <div class="cart-item-info">
+                        <div class="cart-item-name">${item.name}</div>
+                        <div class="cart-item-weight">${item.weight}</div>
+                        <div class="cart-item-price-per-unit">₹${item.price} / ${item.weight.replace(/[0-9]/g, '')}</div>
+                    </div>
+                    <div class="quantity-controls">
+                        <button class="quantity-btn" onclick="updateQuantity('${item.key}', -1)">-</button>
+                        <span>${item.quantity}</span>
+                        <button class="quantity-btn" onclick="updateQuantity('${item.key}', 1)">+</button>
+                    </div>
+                    <div class="cart-item-total-price">₹${item.price * item.quantity}</div>
+                    <button class="remove-item-btn" onclick="removeFromCart('${item.key}')">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                </div>
+            `).join('');
+
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            
+            cartTotal.textContent = `Total: ₹${total}`;
+            cartCountElement.textContent = totalItems;
+        }
+
+        function toggleCart() {
+            const cartModal = document.getElementById('cartModal');
+            cartModal.style.display = cartModal.style.display === 'block' ? 'none' : 'block';
+            updateCartDisplay();
+        }
+
+        function selectPayment(method, element) {
+            selectedPaymentMethod = method;
+            
+            // Remove selected class from all payment options
+            document.querySelectorAll('.payment-option').forEach(option => {
+                option.classList.remove('selected');
+            });
+            
+            // Add selected class to clicked option
+            element.classList.add('selected');
+            
+            // Show/hide UPI details
+            const upiDetails = document.getElementById('upiDetails');
+            if (method === 'upi') {
+                upiDetails.classList.add('show');
+            } else {
+                upiDetails.classList.remove('show');
+            }
+        }
+
+        function copyUpiId() {
+            const upiId = document.getElementById('upiId').textContent;
+            navigator.clipboard.writeText(upiId).then(() => {
+                const copyBtn = document.querySelector('.copy-btn');
+                const originalText = copyBtn.innerHTML;
+                copyBtn.innerHTML = '<i class="fas fa-check"></i> Copied!';
+                copyBtn.style.background = '#4CAF50';
+                
+                setTimeout(() => {
+                    copyBtn.innerHTML = originalText;
+                    copyBtn.style.background = '';
+                }, 2000);
+            }).catch(() => {
+                // Fallback for older browsers
+                const textArea = document.createElement('textarea');
+                textArea.value = upiId;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                alert('UPI ID copied to clipboard!');
+            });
+        }
+
+        function showCustomerDetailsModal() {
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+            
+            document.getElementById('customerModal').style.display = 'block';
+            updateOrderSummary();
+            
+            // Update UPI ID display
+            document.getElementById('upiId').textContent = UPI_ID; // Use configured UPI_ID
+        }
+
+        function closeCustomerModal() {
+            document.getElementById('customerModal').style.display = 'none';
+            document.getElementById('customerForm').reset();
+            // Reset payment selection
+            selectedPaymentMethod = 'cod';
+            document.querySelectorAll('.payment-option').forEach(option => {
+                option.classList.remove('selected');
+            });
+            document.querySelector('.payment-option[onclick*="cod"]').classList.add('selected');
+            document.getElementById('upiDetails').classList.remove('show');
+        }
+
+        function updateOrderSummary() {
+            const orderSummaryItems = document.getElementById('orderSummaryItems');
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            
+            orderSummaryItems.innerHTML = cart.map(item => `
+                <div class="order-item">
+                    <span>${item.name} (${item.weight}) x${item.quantity}</span>
+                    <span>₹${item.price * item.quantity}</span>
+                </div>
+            `).join('') + `
+                <div class="order-item">
+                    <span><strong>Total Amount</strong></span>
+                    <span><strong>₹${total}</strong></span>
+                </div>
+            `;
+        }
+
+        function generateWhatsAppMessage(customerDetails) {
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const orderDate = new Date().toLocaleDateString('en-IN');
+            const orderTime = new Date().toLocaleTimeString('en-IN');
+            
+            let message = `🛍️ *NEW ORDER - ${STORE_NAME}*\n\n`;
+            message += `📅 *Date:* ${orderDate}\n`;
+            message += `🕘 *Time:* ${orderTime}\n\n`;
+            
+            message += `👤 *CUSTOMER DETAILS:*\n`;
+            message += `📝 *Name:* ${customerDetails.name}\n`;
+            message += `📞 *Phone:* ${customerDetails.phone}\n`;
+            if (customerDetails.email) {
+                message += `📧 *Email:* ${customerDetails.email}\n`;
+            }
+            message += `📍 *Address:* ${customerDetails.address}\n`;
+            if (customerDetails.deliveryTime) {
+                message += `⏰ *Preferred Time:* ${customerDetails.deliveryTime}\n`;
+            }
+            if (customerDetails.notes) {
+                message += `📋 *Special Notes:* ${customerDetails.notes}\n`;
+            }
+            
+            message += `\n🛒 *ORDER DETAILS:*\n`;
+            cart.forEach((item, index) => {
+                message += `${index + 1}. ${item.name} (${item.weight}) x${item.quantity} = ₹${item.price * item.quantity}\n`;
+            });
+            
+            message += `\n💰 *TOTAL AMOUNT: ₹${total}*\n\n`;
+            message += `*Payment Method:* ${selectedPaymentMethod === 'cod' ? 'Cash on Delivery' : 'UPI Payment'}\n\n`;
+            message += `✅ Please confirm this order and delivery details.\n`;
+            message += `📞 Contact customer at: ${customerDetails.phone}`;
+            
+            return encodeURIComponent(message);
+        }
+
+        function sendWhatsAppOrder(customerDetails) {
+            // If UPI is selected, just copy UPI ID and close modal without opening WhatsApp or showing success modal
+            if (selectedPaymentMethod === 'upi') {
+                copyUpiId(); // Copy UPI ID to clipboard
+                // Do not show success modal or open WhatsApp for UPI payment initiation
+                // The user is expected to manually make the payment and then share the screenshot on WhatsApp.
+                // The success modal will be shown *after* they confirm payment via WhatsApp.
+                
+                // Clear cart and close modals
+                cart = [];
+                updateCartDisplay();
+                closeCustomerModal();
+                toggleCart();
+                
+                // Do NOT increment happyCustomersCount here for UPI, as the order isn't confirmed yet.
+                // It will be incremented when they actually send the WhatsApp message after payment.
+                
+            } else {
+                // For COD, proceed with WhatsApp message and then show success modal
+                const message = generateWhatsAppMessage(customerDetails);
+                const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
+                
+                // Open WhatsApp in new tab
+                window.open(whatsappURL, '_blank');
+                
+                // Increment happy customers count and save to localStorage
+                happyCustomersCount++;
+                localStorage.setItem('happyCustomersCount', happyCustomersCount);
+                
+                // Clear cart and close modals
+                cart = [];
+                updateCartDisplay();
+                closeCustomerModal();
+                toggleCart();
+                
+                // Show success message for COD
+                showSuccessModal();
+                updateHomeStats(); // Update stats immediately after an order
+            }
+        }
+
+        function showSuccessModal() {
+            const successModal = document.getElementById('successModal');
+            successModal.style.display = 'flex'; // Use flex to center content
+        }
+
+        function closeSuccessModal() {
+            const successModal = document.getElementById('successModal');
+            successModal.style.display = 'none';
+            showPage('products'); // Redirect to products page after success
+        }
+
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        // Stat Counter Animation
+        function animateValue(obj, start, end, duration) {
+            let startTimestamp = null;
+            const step = (timestamp) => {
+                if (!startTimestamp) startTimestamp = timestamp;
+                const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                let currentValue = Math.floor(progress * (end - start) + start);
+                
+                if (obj.id === 'yearsExperience') {
+                    obj.innerHTML = currentValue + '+';
+                } else if (obj.id === 'varietiesAvailable') {
+                    obj.innerHTML = currentValue;
+                } else if (obj.id === 'happyCustomers') {
+                    obj.innerHTML = currentValue;
+                } else if (obj.id === 'vegetarianProducts') {
+                    obj.innerHTML = '100%'; // This is static as per requirement
+                }
+
+                if (progress < 1) {
+                    window.requestAnimationFrame(step);
+                }
+            };
+            window.requestAnimationFrame(step);
+        }
+
+        function animateStatsOnScroll() {
+            const statsSection = document.querySelector('.stats-section');
+            const statNumbers = document.querySelectorAll('.stat-number');
+            let animated = false;
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !animated) {
+                        statNumbers.forEach(stat => {
+                            if (stat.id === 'yearsExperience') {
+                                animateValue(stat, 0, 5, 2000); // Static 40+ years
+                            } else if (stat.id === 'varietiesAvailable') {
+                                animateValue(stat, 0, products.length, 2000); // Real-time product count
+                            } else if (stat.id === 'happyCustomers') {
+                                animateValue(stat, 0, happyCustomersCount, 2000); // Dynamic happy customers
+                            } else if (stat.id === 'vegetarianProducts') {
+                                stat.innerHTML = '100%'; // Static 100%
+                            }
+                        });
+                        animated = true;
+                    }
+                });
+            }, { threshold: 0.5 }); // Trigger when 50% of the section is visible
+
+            observer.observe(statsSection);
+        }
+
+        function updateHomeStats() {
+            // Update immediately without animation for initial load
+            document.getElementById('yearsExperience').textContent = '5+'; 
+            document.getElementById('varietiesAvailable').textContent = products.length;
+            document.getElementById('happyCustomers').textContent = happyCustomersCount;
+            document.getElementById('vegetarianProducts').textContent = '100%';
+        }
+
+        // Testimonial Carousel Logic
+        function scrollTestimonials(direction) {
+            // Check if it's a mobile device (optional, based on your needs)
+            if (window.innerWidth <= 800) {
+                // On mobile, rely on CSS scroll-snap for swiping
+                // You can optionally add logic here if you still want arrows to work differently
+                const testimonialsGrid = document.getElementById('testimonialsGrid');
+                const firstCard = testimonialsGrid.children[0];
+                if (!firstCard) return;
+
+                const cardWidth = firstCard.offsetWidth + parseFloat(getComputedStyle(firstCard).marginRight);
+                testimonialsGrid.scrollBy({
+                    left: direction * cardWidth,
+                    behavior: 'smooth'
+                });
+                return; // Exit to prevent desktop logic from running
+            }
+
+            // Existing desktop logic for scrollTestimonials
+            const testimonialsGrid = document.getElementById('testimonialsGrid');
+            const firstCard = testimonialsGrid.children[0];
+            if (!firstCard) return; // Exit if no cards
+            const cardStyle = getComputedStyle(firstCard);
+            const cardWidth = firstCard.offsetWidth + parseFloat(cardStyle.marginRight);
+            
+            currentTestimonialIndex += direction;
+
+            // Loop around if at ends
+            const totalCards = testimonialsGrid.children.length;
+            // Calculate how many cards can be fully visible
+            const wrapperWidth = testimonialsGrid.parentElement.offsetWidth;
+            const visibleCards = Math.floor(wrapperWidth / cardWidth);
+
+            if (currentTestimonialIndex < 0) {
+                currentTestimonialIndex = totalCards - visibleCards;
+            } else if (currentTestimonialIndex > totalCards - visibleCards) {
+                currentTestimonialIndex = 0;
+            }
+            
+            // Ensure currentTestimonialIndex doesn't go beyond the last possible scroll position
+            if (totalCards > visibleCards && currentTestimonialIndex > totalCards - visibleCards) {
+                currentTestimonialIndex = totalCards - visibleCards;
+            } else if (totalCards <= visibleCards) {
+                currentTestimonialIndex = 0; // No scrolling needed if all fit
+            }
+
+
+            testimonialsGrid.style.transform = `translateX(-${currentTestimonialIndex * cardWidth}px)`;
+        }
+
+
+        // Initialize page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Increment happyCustomersCount on every page load (representing a new visitor)
+            // This is now handled by the `happyCustomersCount` initialization and `sendWhatsAppOrder` for confirmed orders.
+            // happyCustomersCount++;
+            // localStorage.setItem('happyCustomersCount', happyCustomersCount);
+
+            // Show home page by default
+            showPage('home');
+            
+            // Load popular products on home page
+            loadPopularProducts();
+            
+            // Load products after a short delay
+            setTimeout(() => {
+                filteredProducts = [...products];
+                loadProducts();
+            }, 500);
+
+            // Handle customer form submission
+            const customerForm = document.getElementById('customerForm');
+            if (customerForm) {
+                customerForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form data
+                    const customerDetails = {
+                        name: document.getElementById('customerName').value.trim(),
+                        phone: document.getElementById('customerPhone').value.trim(),
+                        email: document.getElementById('customerEmail').value.trim(),
+                        address: document.getElementById('deliveryAddress').value.trim(),
+                        deliveryTime: document.getElementById('deliveryTime').value,
+                        notes: document.getElementById('specialNotes').value.trim()
+                    };
+                    
+                    // Validate required fields
+                    if (!customerDetails.name) {
+                        alert('Please enter your full name');
+                        document.getElementById('customerName').focus();
+                        return;
+                    }
+                    
+                    if (!customerDetails.phone) {
+                        alert('Please enter your phone number');
+                        document.getElementById('customerPhone').focus();
+                        return;
+                    }
+                    
+                    if (!customerDetails.address) {
+                        alert('Please enter your delivery address');
+                        document.getElementById('deliveryAddress').focus();
+                        return;
+                    }
+                    
+                    // Validate phone number format (basic validation)
+                    const phoneRegex = /^[\+]?[0-9\s\-\(\)]{10,15}$/;
+                    if (!phoneRegex.test(customerDetails.phone)) {
+                        alert('Please enter a valid phone number');
+                        document.getElementById('customerPhone').focus();
+                        return;
+                    }
+                    
+                    // Send order via WhatsApp (or handle UPI)
+                    sendWhatsAppOrder(customerDetails);
+                });
+            }
+
+            loadHeroCarouselImages(); // Load images for the carousel
+            startHeroCarousel(); // Start the carousel animation
+            updateHomeStats(); // Initial update of stats
+            animateStatsOnScroll(); // Initialize stat animation observer
+        });
+
+        // Close cart when clicking outside
+        document.getElementById('cartModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                toggleCart();
+            }
+        });
+
+        // Close customer modal when clicking outside
+        document.getElementById('customerModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeCustomerModal();
+            }
+        });
+
+        // Close success modal when clicking outside
+        document.getElementById('successModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeSuccessModal();
+            }
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav-links').classList.remove('active');
+            });
+        });
+
+        // Handle browser back/forward buttons
+        window.addEventListener('popstate', function(e) {
+            if (e.state && e.state.page) {
+                showPage(e.state.page);
+            } else {
+                showPage('home');
+            }
+        });
+    </script>
+</body>
+</html>
